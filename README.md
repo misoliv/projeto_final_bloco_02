@@ -40,11 +40,12 @@ O Diagrama de Classes é um modelo visual usado na programação orientada a obj
 Esse diagrama ajuda a planejar e entender a arquitetura do sistema, mostrando como as entidades interagem e se conectam. É amplamente utilizado nas fases de design e documentação de projetos.
 
 ```mermaid
+
 classDiagram
     direction LR
 
-   tb_usuarios {
-        BIGINT id
+    class tb_usuarios {
+        +BIGINT id <<PK>>
         DATE data_nascimento
         VARCHAR foto "VARCHAR(5000)"
         VARCHAR nome "VARCHAR(255)"
@@ -52,19 +53,19 @@ classDiagram
         VARCHAR usuario "VARCHAR(255)"
     }
 
-    tb_categorias {
-        BIGINT id
+    class tb_categorias {
+        +BIGINT id <<PK>>
         VARCHAR tipo "VARCHAR(255)"
     }
 
-    tb_produtos {
-        BIGINT id
+    class tb_produtos {
+        +BIGINT id <<PK>>
         VARCHAR descricao "VARCHAR(100)"
         VARCHAR foto "VARCHAR(255)"
         VARCHAR marca "VARCHAR(100)"
         VARCHAR nome "VARCHAR(100)"
         DECIMAL preco "DECIMAL(38,2)"
-        BIGINT categoria_id
+        BIGINT categoria_id <<FK>>
     }
 
     tb_categorias ||--o{ tb_produtos : "possui"
