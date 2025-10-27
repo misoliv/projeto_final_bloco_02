@@ -68,7 +68,7 @@ classDiagram
         BIGINT categoria_id <<FK>>
     }
 
-    tb_categorias ||--o{ tb_produtos : "possui"
+    tb_categorias "1" --> "many" tb_produtos : possui
 
 ```
 
