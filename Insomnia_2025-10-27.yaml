@@ -1,0 +1,467 @@
+type: collection.insomnia.rest/5.0
+name: Farmacia
+meta:
+  id: wrk_1a8bd27d7aa7450e8044985a51499449
+  created: 1761570369701
+  modified: 1761570369701
+  description: ""
+collection:
+  - name: Categoria
+    meta:
+      id: fld_fd79430d0c6345b49e74ce72a1c5d1de
+      created: 1761570626161
+      modified: 1761570665798
+      sortKey: -1761570626161
+      description: ""
+    children:
+      - url: http://localhost:8080/categorias
+        name: Criar categoria
+        meta:
+          id: req_8824c183ad0e46eb8fbd653b9ade2fb9
+          created: 1761570640774
+          modified: 1761571000272
+          isPrivate: false
+          description: ""
+          sortKey: -1761570640774
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            		"id": 5,
+            		"tipo": "Higiene Pessoal1"
+            	}
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias/4
+        name: Procurar por ID
+        meta:
+          id: req_fc9ddf5ca7cb45169b8e796793500382
+          created: 1761570740865
+          modified: 1761570985860
+          isPrivate: false
+          description: ""
+          sortKey: -1761570740865
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias
+        name: Listar todas as categorias
+        meta:
+          id: req_ef12f5f9391a4daab93418e0b9c9b1a0
+          created: 1761570753243
+          modified: 1761570972827
+          isPrivate: false
+          description: ""
+          sortKey: -1761570753243
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias
+        name: Atualizar categoria
+        meta:
+          id: req_cb3bc43faf1c46bf9324255e1b3cf60f
+          created: 1761570765504
+          modified: 1761571035510
+          isPrivate: false
+          description: ""
+          sortKey: -1761570765504
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            	{
+            		"id": 5,
+            		"tipo": "Higiene Pessoal12"
+            	}
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias/5
+        name: Deletar categoria
+        meta:
+          id: req_36e5a5bf7d2940729c2f7711f84f0a94
+          created: 1761570782634
+          modified: 1761571050360
+          isPrivate: false
+          description: ""
+          sortKey: -1761570782634
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Produto
+    meta:
+      id: fld_70aeeba3388f4afeab94c0f79a00a83a
+      created: 1761572455826
+      modified: 1761572455826
+      sortKey: -1761537895371
+      description: ""
+    children:
+      - url: http://localhost:8080/produtos
+        name: Criar produto
+        meta:
+          id: req_0f40cec92e6648deb67e870656a69b74
+          created: 1761572455832
+          modified: 1761573697984
+          isPrivate: false
+          description: ""
+          sortKey: -1761570640774
+        method: POST
+        body:
+          mimeType: application/json
+          text: >-
+            	{
+            		"id": 5,
+            		"nome": "Creme Dental Colgate Natural Extracts Bicarbonato e Hortelã 90g",
+            		"descricao": "O Creme Dental Colgate Natural Extracts 90g com bicarbonato e hortelã proporciona limpeza eficaz, ajuda no clareamento e deixa a boca fresca.",
+            		"marca": "Colgate",
+            		"preco": 9.60,
+            		"foto": "https://ik.imagekit.io/milenasoliv10/PerformanceGo_2/colgate.png?updatedAt=1761573637859"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/produtos/4
+        name: Procurar por ID
+        meta:
+          id: req_0da2bcc4272345179679a37a6d65a43b
+          created: 1761572455834
+          modified: 1761573726074
+          isPrivate: false
+          description: ""
+          sortKey: -1761570740865
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/produtos
+        name: Listar todos os produtos
+        meta:
+          id: req_4577f2eba5d740cabc55b4d71c667175
+          created: 1761572455835
+          modified: 1761572505329
+          isPrivate: false
+          description: ""
+          sortKey: -1761570753243
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/produtos
+        name: Atualizar produto
+        meta:
+          id: req_b0483dd52a54450683edceb6ce54a8b9
+          created: 1761572455836
+          modified: 1761573994786
+          isPrivate: false
+          description: ""
+          sortKey: -1761570765504
+        method: PUT
+        body:
+          mimeType: application/json
+          text: >-
+            {
+            		"id": 4,
+            		"nome": "Creme Dental Colgate Natural Extracts Bicarbonato e Hortelã 90g",
+            		"descricao": "O Creme Dental Colgate Natural Extracts 90g com bicarbonato e hortelã proporciona limpeza eficaz, ajuda no clareamento e deixa a boca fresca.",
+            		"marca": "Colgate",
+            		"preco": 9.60,
+            		"foto": "https://ik.imagekit.io/milenasoliv10/PerformanceGo_2/colgate.png?updatedAt=1761573637859",
+            		"categoria": {
+            					"id": 4
+            	}
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/produtos/5
+        name: Deletar produto
+        meta:
+          id: req_7722e642f4a2468e9e3f0a47ccc8a2fa
+          created: 1761572455837
+          modified: 1761573730391
+          isPrivate: false
+          description: ""
+          sortKey: -1761570782634
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Usuario
+    meta:
+      id: fld_027a9c1bd8fe4550ae6d3b9d0ade1125
+      created: 1761575917531
+      modified: 1761575917531
+      sortKey: -1761521529976
+      description: ""
+    children:
+      - url: http://localhost:8080/usuarios/cadastrar
+        name: Cadastrar Usuário
+        meta:
+          id: req_5acfdc94efd44a42842d50200279151e
+          created: 1761575917532
+          modified: 1761580854076
+          isPrivate: false
+          description: ""
+          sortKey: -1761570762438.75
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Diana Luiza",
+            	"usuario": "diana@gmail.com.br",
+            	"senha": "dianaluiza10",
+            	"foto": "link",
+            	"dataNascimento": "1998-08-10"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_078f59ba372f4806ae88bf8d27ff90e9
+          - name: User-Agent
+            value: insomnia/11.6.2
+            id: pair_e47393c38c6346d6ba008a4271d247bb
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/7
+        name: Procurar por ID
+        meta:
+          id: req_65fd9a97e94d4a208068f5f151ee60cb
+          created: 1761575917534
+          modified: 1761580914010
+          isPrivate: false
+          description: ""
+          sortKey: -1761570740865
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+            id: pair_7c4a0fbcbfc54a9da78af514c5db8003
+          - id: pair_a1487bc92d83473db125b779b403d01d
+            name: Authorization
+            value: Bearer
+              eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJkaWFuYUBnbWFpbC5jb20uYnIiLCJpYXQiOjE3NjE1ODA4ODEsImV4cCI6MTc2MTU4NDQ4MX0.BppE5-X9ZYxhbNh5OcTzBP7Vs2Y7-LU9RaawQ318y3eKVNvTk6_Q2NjqrQhZ8UzK
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/all
+        name: Listar todos os Usuários
+        meta:
+          id: req_3c563205a35c411796d28f9d998fbb1e
+          created: 1761575917535
+          modified: 1761580899553
+          isPrivate: false
+          description: ""
+          sortKey: -1761570753243
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+            id: pair_f52957f2f66f43d396a6db4e16730e75
+          - id: pair_22a29d0fd4e74ddb956f7669838039e0
+            name: Authorization
+            value: Bearer
+              eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJkaWFuYUBnbWFpbC5jb20uYnIiLCJpYXQiOjE3NjE1ODA4ODEsImV4cCI6MTc2MTU4NDQ4MX0.BppE5-X9ZYxhbNh5OcTzBP7Vs2Y7-LU9RaawQ318y3eKVNvTk6_Q2NjqrQhZ8UzK
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/atualizar
+        name: Atualizar Usuário
+        meta:
+          id: req_1902059d2036445ab4fc76ff68cabe26
+          created: 1761575917536
+          modified: 1761580928926
+          isPrivate: false
+          description: ""
+          sortKey: -1761570756308.25
+        method: PUT
+        body:
+          mimeType: application/json
+          text: >-
+            	{
+            		"id": 1,
+            		"nome": "Renata Menezes Ferreira",
+            		"usuario": "renatinha1@gmail.com.br",
+            		"senha": "$2a$10$5pquLM53oj05DeNp1bagNumIzP5roApqcirGMvWx1.MhudGnLOP5q",
+            		"foto": "link",
+            		"dataNascimento": "1998-03-01",
+            		"maiorDeIdade": true
+            	}
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_c00e2e0ec1334ec3a58a959dd9fee9c0
+          - name: User-Agent
+            value: insomnia/11.6.2
+            id: pair_cde25582886548a1a926fa7aeb53e952
+          - id: pair_eada1a5ffba744b78c6b693f6affcb98
+            name: Authorization
+            value: Bearer
+              eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJkaWFuYUBnbWFpbC5jb20uYnIiLCJpYXQiOjE3NjE1ODA4ODEsImV4cCI6MTc2MTU4NDQ4MX0.BppE5-X9ZYxhbNh5OcTzBP7Vs2Y7-LU9RaawQ318y3eKVNvTk6_Q2NjqrQhZ8UzK
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/usuarios/logar
+        name: Autenticar Usuário
+        meta:
+          id: req_692f0be5d33949ff9f1522296fc188f8
+          created: 1761576178297
+          modified: 1761580880085
+          isPrivate: false
+          description: ""
+          sortKey: -1761570759373.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |+
+            {
+            	"usuario": "diana@gmail.com.br",
+            	"senha": "dianaluiza10"
+            }
+
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_5701ae2fed8ab2a7c72e963d477c5d7da3064d91
+    created: 1761570369705
+    modified: 1761570369705
+environments:
+  name: Base Environment
+  meta:
+    id: env_5701ae2fed8ab2a7c72e963d477c5d7da3064d91
+    created: 1761570369703
+    modified: 1761570369703
+    isPrivate: false

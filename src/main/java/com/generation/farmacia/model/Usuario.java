@@ -95,7 +95,8 @@ public class Usuario {
 	public void setDataNascimento(LocalDate dataNascimento) {
 		this.dataNascimento = dataNascimento;
 	}
-    public boolean isMaiorDeIdade() {
+
+	public boolean isMaiorDeIdade() {
         if (this.dataNascimento == null) {
             return false;
         }

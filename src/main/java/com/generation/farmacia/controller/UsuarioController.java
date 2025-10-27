@@ -44,10 +44,24 @@ public class UsuarioController {
 	}
 
 	@PostMapping("/cadastrar")
-	public ResponseEntity<Usuario> post(@Valid @RequestBody Usuario usuario) {
-		return usuarioService.cadastrarUsuario(usuario)
-				.map(resposta -> ResponseEntity.status(HttpStatus.CREATED).body(resposta))
-				.orElse(ResponseEntity.status(HttpStatus.BAD_REQUEST).build());
+	public ResponseEntity<?> post(@Valid @RequestBody Usuario usuario) {
+	    if (!usuario.isMaiorDeIdade()) {
+	        return ResponseEntity
+	            .status(HttpStatus.BAD_REQUEST)
+	            .body("O usuário precisa ter 18 anos ou mais para se cadastrar.");
+	    }
+
+	    Optional<Usuario> novoUsuario = usuarioService.cadastrarUsuario(usuario);
+
+	    if (novoUsuario.isPresent()) {
+	        return ResponseEntity
+	            .status(HttpStatus.CREATED)
+	            .body(novoUsuario.get());
+	    } else {
+	        return ResponseEntity
+	            .status(HttpStatus.BAD_REQUEST)
+	            .body("Já existe um usuário cadastrado com este e-mail.");
+	    }
 	}
 
 	@PutMapping("/atualizar")
